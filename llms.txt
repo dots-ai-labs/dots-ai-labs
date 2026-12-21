@@ -1,0 +1,43 @@
+# DOTs
+
+DOTs is one chat with every major model, free for holders on Robinhood Chain. Trading fees pay for the inference (chain ID 4663).
+It provides one chat with every major model: 448 models from 57 providers.
+Access is free for holders of the $DOTs token. There are no accounts, no
+email address and no subscriptions.
+
+## Access rule
+
+Connect a wallet on Robinhood Chain holding at least 1 $DOTs and sign a
+message (personal_sign) to prove control of the address. The balance is
+checked on-chain. The holder gate is currently in pre-launch: the chat and
+the API open at token launch, Monday, December 21, 2026, 12:00 PM
+(America/Caracas).
+
+## Fees
+
+Trading $DOTs carries a 4% fee: 3% to the inference fund, 1% to Pons.
+The inference fund pays the cost of running the models, so holders chat
+free with no per-message price.
+
+## Links
+
+- Chat: https://dots.pm/
+- Models (full catalog with context windows): https://dots.pm/models
+- Machine-readable catalog (OpenAI list shape): https://dots.pm/v1/models
+- Catalog JSON: https://dots.pm/api/models
+- Docs: https://dots.pm/docs
+- Protocol (fee loop, gate, contracts): https://dots.pm/protocol
+- Developers (API reference): https://dots.pm/developers
+- Security model: https://dots.pm/security
+- Terms: https://dots.pm/terms
+- Privacy: https://dots.pm/privacy
+- GitHub: https://github.com/dots-ai-labs
+- X: https://x.com/dots_labs
+
+## API
+
+POST https://dots.pm/v1/chat/completions: OpenAI-compatible chat
+completions, authenticated by wallet signature headers
+(X-DOTs-Address, X-DOTs-Signature over a single-use message from
+GET /api/nonce) or by a session token as Authorization: Bearer.
+See https://dots.pm/developers for the full reference.
