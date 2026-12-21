@@ -50,7 +50,7 @@ The inference fund pays for the model calls holders make. Trading activity fills
 
 ## Status
 
-Pre-launch. The chat, the catalog, the holder gate, and API authentication are built and public at dots.pm. The chat opens at token launch: Monday, December 21, 2026, 12:00 PM (America/Caracas). The $DOTs contract address is published at launch on the site protocol page and in [dots-app/docs/protocol.md](https://github.com/dots-ai-labs/dots-app/blob/main/docs/protocol.md). Do not trust a $DOTs contract address from any other source.
+Live. Launched Monday, December 21, 2026, 12:00 PM (America/Caracas). The chat is open at dots.pm to wallets holding at least 1 $DOTs. The $DOTs contract address is 0xb111fbee2ffd9b7f7641e10ca9b16c7d089166ca, also published on the site protocol page and in [dots-app/docs/protocol.md](https://github.com/dots-ai-labs/dots-app/blob/main/docs/protocol.md). Do not trust a $DOTs contract address from any other source.
 
 ## Links
 
