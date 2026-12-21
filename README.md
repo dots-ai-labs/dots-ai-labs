@@ -16,7 +16,7 @@ DOTs is a single chat at [dots.pm](https://dots.pm) with every major model in on
 - Sign a message to prove control of the wallet. Signing moves no funds.
 - Chat with any model in the catalog, at no per-use cost.
 
-There are no accounts, no email addresses, no subscriptions, and no credits. Every holder gets the same catalog and the same terms. Per-wallet rate limits run on the server so the shared capacity stays shared.
+There are no accounts, no email addresses, no subscriptions, and no credits. Every holder gets the same catalog and the same terms. Free means free: no per-wallet usage caps. The holder gate runs on the server.
 
 ## The fee loop
 
